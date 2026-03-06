@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - ByronStatics</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #1a1a1a; --secondary: #f5f5f5; --accent: #d4a574; --text: #333; --white: #fff; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text); }
+
+        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--accent); }
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        .page-header { background: linear-gradient(135deg, #1a1a1a 0%, #333 100%); color: var(--white); padding: 8rem 2rem 4rem; text-align: center; }
+        .page-header h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+
+        .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .about-text h2 { font-size: 2rem; margin-bottom: 1.5rem; color: var(--primary); }
+        .about-text p { margin-bottom: 1rem; color: #666; }
+        .about-image { background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%); height: 400px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 8rem; }
+
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 4rem; }
+        .stat-item { text-align: center; padding: 2rem; background: var(--secondary); border-radius: 10px; }
+        .stat-number { font-size: 2.5rem; font-weight: bold; color: var(--accent); }
+        .stat-label { color: #666; }
+
+        .team { margin-top: 4rem; }
+        .team h2 { text-align: center; font-size: 2rem; margin-bottom: 2rem; color: var(--primary); }
+
+        footer { background: var(--primary); color: var(--white); padding: 3rem 2rem; text-align: center; margin-top: 4rem; }
+
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 1rem; }
+            .about-content { grid-template-columns: 1fr; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Byron<span>Statics</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1>About Us</h1>
+        <p>Learn more about ByronStatics and our mission</p>
+    </div>
+
+    <div class="container">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <p>At ByronStatics, we are passionate about bringing back the golden era of analog audio. We believe that there's something magical about the warm, authentic sound of cassette tapes that digital formats simply can't replicate.</p>
+                <p>Founded with a mission to preserve the nostalgia and craftsmanship of vintage audio equipment, we design and manufacture premium cassette players, radios, and audio accessories that combine classic aesthetics with modern functionality.</p>
+                <p>Our products are crafted with attention to detail, using high-quality components to ensure the best possible audio experience. Whether you're a collector, a music enthusiast, or someone discovering the joy of cassette tapes for the first time, ByronStatics has something for you.</p>
+            </div>
+            <div class="about-image">📼</div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Products</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4.5★</div>
+                <div class="stat-label">Average Rating</div>
+            </div>
+        </div>
+
+        <div class="team">
+            <h2>Our Values</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Quality First</h3>
+                    <p>We never compromise on quality. Every product undergoes rigorous testing to ensure it meets our high standards.</p>
+                </div>
+                <div class="about-text">
+                    <h3>Customer Satisfaction</h3>
+                    <p>Your satisfaction is our top priority. We offer responsive support and a hassle-free return policy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h3>ByronStatics</h3>
+            <p>Retro Audio Collections - Bringing Back the Classic Sound</p>
+            <p style="margin-top: 1rem;">&copy; 2026 ByronStatics. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
